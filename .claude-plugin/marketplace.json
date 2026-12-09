@@ -1263,7 +1263,7 @@
         "url": "https://github.com/awslabs/agent-plugins.git",
         "path": "plugins/databases-on-aws",
         "ref": "main",
-        "sha": "fbefb3764e67558fe10ac834dd85db49734aa9b6"
+        "sha": "6db7b31907965f375d78b5cda3011de0547ca7ac"
       },
       "homepage": "https://github.com/awslabs/agent-plugins"
     },
