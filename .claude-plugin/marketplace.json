@@ -1335,7 +1335,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/datarobot-oss/datarobot-agent-skills.git",
-        "sha": "53a4dacc6b55f4fe3ab4840829ebf2d1ea1477dc"
+        "sha": "0a8b288cfcb48efacdfd18584b82c2c82ef0a710"
       },
       "homepage": "https://datarobot.com"
     },
