@@ -926,7 +926,7 @@
         "url": "https://github.com/clay-run/agent-plugins.git",
         "path": "clay",
         "ref": "main",
-        "sha": "769514a3a23683fcc7cbbf32067538d17e465381"
+        "sha": "38d1a7c8eed4b37d02b6b7c90c0956f920e64c53"
       },
       "homepage": "https://github.com/clay-run/agent-plugins/tree/main/clay"
     },
