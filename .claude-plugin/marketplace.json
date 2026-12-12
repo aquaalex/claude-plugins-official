@@ -4383,7 +4383,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/Dynatrace/dynatrace-for-ai.git",
-        "sha": "4f9aa71f9802aa6db0a4069ae5619eb3392ff411"
+        "sha": "7b281cfd442f43f9225cc8a58bdfacc561873d0a"
       },
       "homepage": "https://www.dynatrace.com/hub/detail/claude-code-cli/"
     },
